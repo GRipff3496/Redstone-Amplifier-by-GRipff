@@ -61,13 +61,15 @@ processResources {
     inputs.property "mod_name", project.mod_name
     inputs.property "mod_authors", project.mod_authors
     inputs.property "mod_group_id", project.mod_group_id
+    inputs.property "mod_logoFile", project.mod_logoFile
 
     filesMatching('META-INF/mods.toml') {
         expand "mod_id": project.mod_id,
                 "mod_version": project.mod_version,
                 "mod_name": project.mod_name,
                 "mod_authors": project.mod_authors,
-                "mod_group_id": project.mod_group_id
+                "mod_group_id": project.mod_group_id,
+                "mod_logoFile": project.mod_logoFile
     }
 }
 

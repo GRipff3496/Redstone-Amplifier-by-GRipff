@@ -4,7 +4,7 @@
 
 modLoader="javafml"
 loaderVersion="[66,)"
-license="All Rights Reserved"
+license="MIT License"
 #issueTrackerURL="https://github.com/MyOrganization/MyMod/" #optional
 #clientSideOnly=true #optional, default=false
 
@@ -14,7 +14,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 #updateJSONURL="https://example.com/updates.json" #optional
 #displayURL="https://example.com/" #optional
-#logoFile="examplemod.png" #optional
+logoFile="${mod_logoFile}"
 #credits="" #optional
 authors="${mod_authors}" #optional
 #displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
